@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="theme-color" content="#3B3D41">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIRIS.dev | Desarrollo Web, Apps y Automatización Accesible</title>
+  <meta name="description" content="Desarrolladora web y analista IT: sitios web rápidos, apps a medida, chatbots y automatizaciones a precios accesibles. Entrega en 3 a 5 días.">
+  <meta property="og:title" content="AIRIS.dev | Desarrollo Web y Soluciones Digitales">
+  <meta property="og:description" content="Páginas web, apps, chatbots y automatizaciones a precios justos y sin complicaciones.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230F172A'/><text x='50' y='67' font-size='48' text-anchor='middle' fill='%230D9488' font-family='monospace' font-weight='700'>&lt;/&gt;</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "AIRIS.dev",
+    "description": "Páginas web, apps, chatbots, automatizaciones, contenido y asistencia virtual a precios accesibles",
+    "email": "fio.linares69@gmail.com",
+    "areaServed": "Worldwide",
+    "knowsLanguage": ["es", "en"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contacto">Saltar al formulario de contacto</a>
+
+  <!-- Navegación Minimalista -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#inicio" data-view="inicio">
+        <span class="logo-code">&lt;/&gt;</span>
+        <span>AIRIS<span class="logo-accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <button type="button" class="nav-link active" data-view="inicio">Inicio</button>
+        <button type="button" class="nav-link" data-view="servicios">Servicios</button>
+        <button type="button" class="nav-link" data-view="portafolio">Proyectos</button>
+        <button type="button" class="nav-link" data-view="proceso">Proceso & Tarifas</button>
+        <button type="button" class="nav-link" data-view="sobre-mi">Sobre mí</button>
+        <button type="button" class="btn btn-primary btn-sm" data-view="contacto">Cotizar gratis</button>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- ==================== VISTA 1: INICIO ==================== -->
+    <section id="view-inicio" class="view active" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Disponible para proyectos · Precios accesibles</span>
+          </div>
+          <h1 id="hero-title">Tu web, app o chatbot listo en días, <span class="accent-text">sin pagar de más.</span></h1>
+          <p class="hero-lead">Ayudo a emprendedores, negocios y profesionales a lanzar sitios web rápidos, apps prácticas y automatizaciones en Python con tarifas por debajo del mercado y trato directo.</p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-view="contacto">
+              <span>Pedir cotización gratis</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button type="button" class="btn btn-outline" data-view="servicios">Ver servicios</button>
+          </div>
+
+          <div class="metrics-strip">
+            <div class="metric-item">
+              <span class="metric-val">3–5 días</span>
+              <span class="metric-lbl">Entrega rápida</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-val">Precios justos</span>
+              <span class="metric-lbl">Tarifas negociables</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-val">100% Tuyo</span>
+              <span class="metric-lbl">Sin mensualidades ocultas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Asistente interactivo ligero (20% tech) -->
+        <div class="hero-visual">
+          <div class="chat-card" aria-label="Asistente rápido de consultas">
+            <div class="chat-header">
+              <div class="chat-agent">
+                <span class="agent-badge">&gt;_</span>
+                <div>
+                  <strong>Asistente AIRIS</strong>
+                  <span>Respuestas rápidas · Demo en vivo</span>
+                </div>
+              </div>
+              <span class="badge-live">En línea</span>
+            </div>
+
+            <div class="chat-body" id="chatBody" aria-live="polite">
+              <div class="msg bot">
+                <p>¡Hola! Este es un ejemplo real del chatbot que puedo añadir a tu página web. Haz clic en una duda frecuente:</p>
+              </div>
+            </div>
+
+            <div class="chips-area" id="chips">
+              <button type="button" data-q="precio">¿Cuánto cuesta una web?</button>
+              <button type="button" data-q="tiempo">¿Cuánto tardas?</button>
+              <button type="button" data-q="hosting">Dominio y hosting</button>
+              <button type="button" data-q="bot">¿Cómo ayuda un chatbot?</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vista previa limpia de diseño -->
+      <div class="container preview-banner">
+        <div class="preview-card">
+          <div class="preview-text">
+            <span class="mono-tag">// DISEÑO CLARO & FUNCIONAL</span>
+            <h2>Páginas pensadas para que tus clientes te entiendan y te contacten</h2>
+            <p>Nada de adornos innecesarios que hacen lenta tu página. Diseño interfaces ordenadas, adaptadas al celular y fáciles de usar para cualquier persona.</p>
+            <div class="quick-nav-pills">
+              <button type="button" class="pill-link" data-view="portafolio">Ver ejemplos de trabajo →</button>
+              <button type="button" class="pill-link" data-view="proceso">Cómo trabajo y tarifas →</button>
+            </div>
+          </div>
+          <div class="preview-image">
+            <img src="img/ejemplo-tienda.jpg" alt="Ejemplo de tienda online de productos naturales con catálogo y botón de compra" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 2: SERVICIOS ==================== -->
+    <section id="view-servicios" class="view" hidden aria-labelledby="services-title">
+      <div class="container section-block">
+        <div class="section-head">
+          <span class="mono-tag">// SERVICIOS</span>
+          <h2 id="services-title">Soluciones prácticas para tu negocio o proyecto</h2>
+          <p class="section-desc">Elige una categoría para ver en qué puedo ayudarte hoy mismo.</p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Categorías de servicios">
+          <button type="button" role="tab" aria-selected="true" data-t="it">Web & Apps</button>
+          <button type="button" role="tab" aria-selected="false" data-t="auto">Chatbots & Python</button>
+          <button type="button" role="tab" aria-selected="false" data-t="social">Redes & Video</button>
+          <button type="button" role="tab" aria-selected="false" data-t="docs">Textos & Asistencia</button>
+        </div>
+
+        <div class="cards-grid panel" id="p-it">
+          <article class="clean-card">
+            <div class="card-icon">&lt;/&gt;</div>
+            <h3>Páginas web y Landing Pages</h3>
+            <p>Sitios modernos, claros y listos para abrir rápido en celulares y computadoras.</p>
+            <div class="card-example"><span>Ejemplo:</span> Web de servicios con catálogo y botón directo a WhatsApp o correo.</div>
+          </article>
+          <article class="clean-card">
+            <div class="card-icon">📱</div>
+            <h3>Apps web a medida</h3>
+            <p>Herramientas sencillas pero útiles: cotizadores automáticos, catálogos interactivos y formularios avanzados.</p>
+            <div class="card-example"><span>Ejemplo:</span> Calculadora de presupuestos al instante para tus clientes.</div>
+          </article>
+          <article class="clean-card">
+            <div class="card-icon">🔧</div>
+            <h3>Arreglos y mejoras web</h3>
+            <p>¿Ya tienes una página pero algo falla o se ve mal en el celular? Lo reviso y lo dejo funcionando bien.</p>
+            <div class="card-example"><span>Ejemplo:</span> Reparar formularios que no envían y mejorar velocidad de carga.</div>
+          </article>
+        </div>
+
+        <div class="cards-grid panel" id="p-auto" hidden>
+          <article class="clean-card">
+            <div class="card-icon">💬</div>
+            <h3>Chatbots para tu web</h3>
+            <p>Asistentes automáticos que responden preguntas frecuentes 24/7 y guían a tus visitantes hacia la compra.</p>
+            <div class="card-example"><span>Ejemplo:</span> Bot de atención inicial como el de la pantalla de inicio.</div>
+          </article>
+          <article class="clean-card">
+            <div class="card-icon">🐍</div>
+            <h3>Scripts en Python</h3>
+            <p>Automatización de tareas repetitivas: extracción de datos web, limpieza de listas y generación de reportes.</p>
+            <div class="card-example"><span>Ejemplo:</span> Script que recopila precios o contactos y los ordena en Excel.</div>
+          </article>
+          <article class="clean-card">
+            <div class="card-icon">⚡</div>
+            <h3>Conexión de formularios</h3>
+            <p>Integración de tus formularios web directo con tu correo electrónico u hojas de cálculo sin pagar mensualidades.</p>
+            <div class="card-example"><span>Ejemplo:</span> Notificaciones inmediatas cada vez que alguien cotiza.</div>
+          </article>
+        </div>
+
+        <div class="cards-grid panel" id="p-social" hidden>
+          <article class="clean-card">
+            <div class="card-icon">▶</div>
+            <h3>Optimización de YouTube</h3>
+            <p>Mejora de títulos, descripciones, palabras clave y estructura para que tus videos lleguen a más personas.</p>
+            <div class="card-example"><span>Ejemplo:</span> Optimización SEO completa para 10 videos de tu canal.</div>
+          </article>
+          <article class="clean-card">
+            <div class="card-icon">🎬</div>
+            <h3>Videos cortos y subtítulos</h3>
+            <p>Edición limpia para Shorts/Reels sin voz, con música y subtítulos sincronizados en español o inglés.</p>
+            <div class="card-example"><span>Ejemplo:</span> Videos promocionales listos para publicar en redes.</div>
+          </article>
+          <article class="clean-card">
+            <div class="card-icon">✍️</div>
+            <h3>Guiones y textos para redes</h3>
+            <p>Guiones cortos de 45 a 60 segundos y descripciones claras para presentar tus productos o servicios.</p>
+            <div class="card-example"><span>Ejemplo:</span> Pack de 15 ideas y textos listos para publicar.</div>
+          </article>
+        </div>
+
+        <div class="cards-grid panel" id="p-docs" hidden>
+          <article class="clean-card">
+            <div class="card-icon">📄</div>
+            <h3>CVs y documentos PDF</h3>
+            <p>Diseño limpio y profesional de currículums, cotizaciones, menús digitales y presentaciones.</p>
+            <div class="card-example"><span>Ejemplo:</span> Rediseño de CV moderno listo para enviar a empresas.</div>
+          </article>
+          <article class="clean-card">
+            <div class="card-icon">📊</div>
+            <h3>Búsqueda y comparativas</h3>
+            <p>Investigación de herramientas, precios o plataformas resumida en una tabla clara para ayudarte a decidir.</p>
+            <div class="card-example"><span>Ejemplo:</span> Comparativa de mejores hostings económicos para tu web.</div>
+          </article>
+          <article class="clean-card">
+            <div class="card-icon">🗂️</div>
+            <h3>Asistencia virtual IT</h3>
+            <p>Apoyo en organización de archivos, tablas de Excel, configuración de cuentas y soporte digital diario.</p>
+            <div class="card-example"><span>Ejemplo:</span> Ordenar y limpiar bases de datos de clientes en Excel.</div>
+          </article>
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h3>¿Necesitas algo puntual o tienes un presupuesto definido?</h3>
+            <p>Cuéntame qué buscas y adaptamos la solución a lo que realmente necesitas.</p>
+          </div>
+          <button type="button" class="btn btn-primary" data-view="contacto">Consultar sin compromiso</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 3: PROYECTOS ==================== -->
+    <section id="view-portafolio" class="view" hidden aria-labelledby="portfolio-title">
+      <div class="container section-block">
+        <div class="section-head">
+          <span class="mono-tag">// LO QUE CONSTRUYO</span>
+          <h2 id="portfolio-title">Ejemplos de soluciones listas para usar</h2>
+          <p class="section-desc">Diseños limpios, rápidos y pensados para funcionar bien desde el primer día.</p>
+        </div>
+
+        <div class="showcase-feature">
+          <img src="img/ejemplo-web-estudio.jpg" alt="Ejemplo de página web de un estudio de diseño con servicios y proyectos recientes">
+          <div class="showcase-overlay-info">
+            <span class="badge-tech">Diseño Responsive + Código Limpio</span>
+            <h3>Tiendas, Catálogos y Webs Fáciles de Usar</h3>
+            <p>Priorizo la claridad y la velocidad de carga para que cualquier cliente navegue y compre sin perderse tanto desde el teléfono como desde una laptop.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag">Sitio Web</span>
+              <span class="project-time">3–4 días</span>
+            </div>
+            <h3>Página Web para Negocio o Marca Personal</h3>
+            <p>Presentación clara de tus servicios, preguntas frecuentes, botones de contacto rápido y formulario directo a tu correo.</p>
+            <ul class="stack-tags">
+              <li>HTML5 / CSS3</li>
+              <li>Adaptable a móvil</li>
+              <li>SEO Básico</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag">Automatización</span>
+              <span class="project-time">3–5 días</span>
+            </div>
+            <h3>Asistente de Preguntas Frecuentes</h3>
+            <p>Chatbot integrado en tu página para responder precios, horarios y dudas comunes al instante sin que tengas que estar conectado.</p>
+            <ul class="stack-tags">
+              <li>JavaScript</li>
+              <li>Atención 24/7</li>
+              <li>Personalizable</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-tag">Python</span>
+              <span class="project-time">5–7 días</span>
+            </div>
+            <h3>Scripts de Ahorro de Tiempo</h3>
+            <p>Pequeños programas a medida para extraer datos de páginas públicas, organizar archivos Excel o automatizar tareas repetitivas.</p>
+            <ul class="stack-tags">
+              <li>Python 3</li>
+              <li>Excel / CSV</li>
+              <li>Fácil de ejecutar</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="center-action">
+          <button type="button" class="btn btn-primary" data-view="contacto">Pedir presupuesto para mi idea</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 4: PROCESO Y TARIFAS ==================== -->
+    <section id="view-proceso" class="view" hidden aria-labelledby="process-title">
+      <div class="container section-block">
+        <div class="section-head">
+          <span class="mono-tag">// TRANSPARENCIA TOTAL</span>
+          <h2 id="process-title">Proceso simple y tarifas accesibles</h2>
+          <p class="section-desc">Trabajo de forma directa, sin intermediarios ni costos inflados de agencia.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Me cuentas tu idea</h3>
+            <p>Hablamos de lo que necesitas. Si no sabes por dónde empezar, te asesoro gratis.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Acordamos un precio justo</h3>
+            <p>Te doy un presupuesto cerrado por debajo del mercado y una fecha exacta de entrega.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Ves avances reales</h3>
+            <p>Te muestro cómo va quedando tu web o herramienta para hacer ajustes antes de terminar.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <h3>Entrega y publicación</h3>
+            <p>Dejamos tu proyecto funcionando en internet y te explico cómo usarlo fácilmente.</p>
+          </div>
+        </div>
+
+        <div class="pricing-section">
+          <h3 class="sub-heading">Modalidades de trabajo</h3>
+          <div class="plans-grid">
+            <article class="plan-card">
+              <span class="plan-badge">Ideal para empezar</span>
+              <h4>Landing Page o Chatbot</h4>
+              <div class="plan-price">Precio accesible</div>
+              <p class="plan-time">Entrega: <strong>3 a 5 días</strong></p>
+              <ul class="plan-list">
+                <li>Diseño limpio adaptado a celular</li>
+                <li>Formulario directo a tu correo</li>
+                <li>Ayuda para subirla a internet</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-full" data-view="contacto">Consultar precio</button>
+            </article>
+
+            <article class="plan-card featured">
+              <span class="plan-badge accent">Más elegido</span>
+              <h4>Web Completa o App Web</h4>
+              <div class="plan-price">Tarifa negociable</div>
+              <p class="plan-time">Entrega: <strong>5 a 7 días</strong></p>
+              <ul class="plan-list">
+                <li>Varias secciones o herramientas a medida</li>
+                <li>Chatbot de consultas incluido</li>
+                <li>Código 100% tuyo sin cuotas fijas</li>
+              </ul>
+              <button type="button" class="btn btn-primary btn-full" data-view="contacto">Cotizar mi proyecto</button>
+            </article>
+
+            <article class="plan-card">
+              <span class="plan-badge">Tareas puntuales</span>
+              <h4>Scripts, Arreglos o Contenido</h4>
+              <div class="plan-price">Pago por tarea</div>
+              <p class="plan-time">Entrega: <strong>2 a 5 días</strong></p>
+              <ul class="plan-list">
+                <li>Scripts en Python o limpieza de datos</li>
+                <li>Corrección de errores en webs</li>
+                <li>CVs en PDF, subtítulos o SEO YouTube</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-full" data-view="contacto">Pedir ayuda puntual</button>
+            </article>
+          </div>
+
+          <div class="hosting-box">
+            <div class="hosting-icon">✓</div>
+            <div>
+              <h4>Tu dominio y tu web siempre estarán a tu nombre</h4>
+              <p>No te ato a contratos ni mensualidades conmigo. Te guío paso a paso para que compres tu propio dominio y hosting económico (o uses opciones gratuitas según el caso) y tengas el control total.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 5: SOBRE MÍ & FAQ ==================== -->
+    <section id="view-sobre-mi" class="view" hidden aria-labelledby="about-title">
+      <div class="container section-block">
+        <div class="about-grid">
+          <div class="about-photo-wrap">
+            <div class="photo-frame">
+              <img src="img/developer-portrait.png" alt="Desarrolladora web de AIRIS.dev sonriendo en su escritorio">
+            </div>
+            <div class="photo-caption">
+              <span class="pulse-dot"></span>
+              <span>AIRIS.dev · Trato directo y sin tecnicismos</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="mono-tag">// SOBRE MÍ</span>
+            <h2 id="about-title">Hola, te ayudo a llevar tu proyecto a internet sin complicarte</h2>
+            <p>Soy analista IT freelance con formación en <strong>Diseño Gráfico e Informática</strong>. Combino el diseño ordenado con la programación práctica para crear páginas web, aplicaciones y herramientas que realmente te sirvan en el día a día.</p>
+            <p>Sé que contratar desarrollo web suele parecer costoso o lleno de términos difíciles. Por eso trabajo con <strong>precios accesibles</strong>, comunicación clara y entregas rápidas. Atiendo en <strong>español e inglés</strong>.</p>
+
+            <div class="skills-cluster">
+              <span>Desarrollo Web</span>
+              <span>Apps a medida</span>
+              <span>Python</span>
+              <span>Chatbots</span>
+              <span>Diseño Gráfico</span>
+              <span>Automatización</span>
+              <span>Español · English</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-wrapper">
+          <h3 class="sub-heading">Preguntas frecuentes</h3>
+          <div class="faq-list">
+            <details>
+              <summary>¿Necesito saber de programación o diseño para pedir mi web?</summary>
+              <p>Para nada. Tú me explicas con tus palabras qué haces y qué quieres lograr; yo me encargo de la estructura, el diseño y la parte técnica.</p>
+            </details>
+            <details>
+              <summary>¿Por qué tus precios son más accesibles que una agencia?</summary>
+              <p>Porque trabajas directamente conmigo, sin intermediarios ni gastos de oficina. Pagas únicamente por el desarrollo real de tu proyecto.</p>
+            </details>
+            <details>
+              <summary>¿Puedo pedir algo pequeño, como arreglar una página o hacer un CV?</summary>
+              <p>Sí, claro. Realizo tanto proyectos completos como tareas puntuales y ajustes rápidos.</p>
+            </details>
+            <details>
+              <summary>¿Cómo empezamos?</summary>
+              <p>Escríbeme desde la pestaña de contacto o a mi correo contándome brevemente tu idea. Te respondo en menos de 24 horas con una propuesta clara.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISTA 6: CONTACTO ==================== -->
+    <section id="view-contacto" class="view" hidden aria-labelledby="contact-title">
+      <div class="container section-block">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="mono-tag">// CONTACTO</span>
+            <h2 id="contact-title">Hablemos de tu idea</h2>
+            <p>Cuéntame qué necesitas o cuál es tu presupuesto aproximado. Te respondo rápido con una propuesta clara y sin compromiso.</p>
+
+            <div class="contact-cards">
+              <div class="c-item">
+                <span class="c-label">Correo electrónico directo</span>
+                <a href="mailto:fio.linares69@gmail.com" class="c-val">fio.linares69@gmail.com</a>
+              </div>
+              <div class="c-item">
+                <span class="c-label">Idiomas</span>
+                <span class="c-val">Español e Inglés</span>
+              </div>
+              <div class="c-item">
+                <span class="c-label">Respuesta habitual</span>
+                <span class="c-val">En menos de 24 horas</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="clean-form" id="form" action="https://formspree.io/f/xyejkpvp" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde AIRIS.dev">
+            <div class="form-group">
+              <label for="nombre">Tu nombre</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Ej. María Gómez" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email">Tu correo electrónico</label>
+              <input id="email" name="email" type="email" placeholder="tu@correo.com" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="servicio">¿Qué necesitas?</label>
+              <select id="servicio" name="servicio">
+                <option>Página web / Landing page</option>
+                <option>App web a medida</option>
+                <option>Chatbot de atención</option>
+                <option>Script en Python / Automatización</option>
+                <option>Arreglo o mejora de web existente</option>
+                <option>YouTube / Edición de video / Subtítulos</option>
+                <option>CV en PDF / Documentos / Asistencia IT</option>
+                <option>Otro proyecto</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Cuéntame brevemente sobre tu proyecto</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Qué te gustaría crear, para cuándo lo necesitas o cualquier duda que tengas..." required></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">Enviar consulta gratis</button>
+            <p id="status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo"><span class="logo-code">&lt;/&gt;</span> AIRIS<span class="logo-accent">.dev</span></span>
+        <p>Desarrollo web, apps y automatización accesible.</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" data-view="inicio">Inicio</button>
+        <button type="button" data-view="servicios">Servicios</button>
+        <button type="button" data-view="portafolio">Proyectos</button>
+        <button type="button" data-view="proceso">Tarifas</button>
+        <button type="button" data-view="sobre-mi">Sobre mí</button>
+        <button type="button" data-view="contacto">Contacto</button>
+      </div>
+      <p class="copyright">© <span id="y"></span> AIRIS.dev</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
